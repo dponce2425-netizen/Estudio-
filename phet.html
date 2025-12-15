@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulaciones de Química - PhET Rediseño</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>PhET Simulations</h1>
+        </div>
+        <nav>
+            <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+            <ul class="nav-menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Simulaciones</a></li>
+                <li><a href="#">Química</a></li>
+                <li><a href="#">Acerca de</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <aside class="filters">
+            <h2>Filtros</h2>
+            <form>
+                <label><input type="checkbox"> Básico</label>
+                <label><input type="checkbox"> Avanzado</label>
+                <label><input type="checkbox"> Interactivo</label>
+                <button type="submit">Aplicar</button>
+            </form>
+        </aside>
+
+        <section class="simulations">
+            <h2>Simulaciones de Química</h2>
+            <div class="grid">
+                <article class="sim-card">
+                    <img src="placeholder.jpg" alt="Simulación 1">
+                    <h3>Átomos y Moléculas</h3>
+                    <p>Explora la estructura básica de la materia.</p>
+                    <a href="#" class="btn">Ver Simulación</a>
+                </article>
+                <!-- Repetir para más simulaciones -->
+                <article class="sim-card">
+                    <img src="placeholder.jpg" alt="Simulación 2">
+                    <h3>Reacciones Químicas</h3>
+                    <p>Observa cómo reaccionan los elementos.</p>
+                    <a href="#" class="btn">Ver Simulación</a>
+                </article>
+                <!-- Añadir más tarjetas según sea necesario -->
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 PhET Colorado. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script> <!-- Para toggle del menú -->
+</body>
+</html>
